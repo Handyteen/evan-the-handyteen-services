@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Evan | Handy Services</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+margin:0;
+font-family:'Poppins',sans-serif;
+background:#f6f1ea;
+color:#2b2b2b;
+}
+
+/* HEADER */
+header{
+padding:18px;
+text-align:center;
+background:white;
+border-bottom:1px solid #ddd;
+font-weight:800;
+font-size:20px;
+}
+
+/* HERO */
+.hero{
+text-align:center;
+padding:80px 20px;
+background:#efe6db;
+}
+
+.hero h1{
+font-size:40px;
+margin:0;
+}
+
+.hero span{
+color:#8b5e3c;
+}
+
+.hero p{
+max-width:600px;
+margin:15px auto;
+color:#555;
+}
+
+/* SERVICES */
+section{
+padding:50px 20px;
+}
+
+h2{
+text-align:center;
+font-size:24px;
+margin-bottom:20px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:15px;
+max-width:1000px;
+margin:auto;
+}
+
+.card{
+background:white;
+border-radius:12px;
+overflow:hidden;
+box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+.card img{
+width:100%;
+height:150px;
+object-fit:cover;
+}
+
+.card-content{
+padding:12px;
+}
+
+.card h3{
+margin:0;
+color:#8b5e3c;
+}
+
+/* BUTTON */
+.btn{
+display:block;
+width:90%;
+margin:10px auto 15px;
+padding:12px;
+background:#8b5e3c;
+color:white;
+border:none;
+border-radius:8px;
+font-weight:600;
+cursor:pointer;
+}
+
+.btn:hover{
+background:#6d452b;
+}
+
+/* CONTACT */
+.contact{
+text-align:center;
+padding:40px 20px;
+background:white;
+}
+
+.email{
+color:#8b5e3c;
+font-weight:700;
+}
+
+/* FOOTER */
+footer{
+text-align:center;
+padding:15px;
+background:#2b2b2b;
+color:white;
+font-size:13px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+Evan Handy Services — Aylmer, Quebec
+</header>
+
+<div class="hero">
+<h1>Reliable <span>Local Help</span></h1>
+<p>Affordable yard work, cleaning, childcare, pet care, and home services. Simple, honest, and dependable.</p>
+</div>
+
+<section>
+<h2>My Services</h2>
+
+<div class="grid">
+
+<!-- HOUSE -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1560184897-6d9f1c1a2d7b">
+<div class="card-content">
+<h3>House Sitting</h3>
+<p>Watch your home & pets while you are away.</p>
+</div>
+<button class="btn" onclick="book('House Sitting')">Book</button>
+</div>
+
+<!-- CLEANING -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1581579185169-3a4f6d7a3c4f">
+<div class="card-content">
+<h3>Cleaning</h3>
+<p>Help with chores and household tasks.</p>
+</div>
+<button class="btn" onclick="book('Cleaning')">Book</button>
+</div>
+
+<!-- CHILDCARE -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1584824486509-112e4181ff6b">
+<div class="card-content">
+<h3>Childcare</h3>
+<p>Safe, fun care while you are busy.</p>
+</div>
+<button class="btn" onclick="book('Childcare')">Book</button>
+</div>
+
+<!-- YARD -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1599687351724-dfa3c4ff81c4">
+<div class="card-content">
+<h3>Yard Work</h3>
+<p>Lawn mowing, raking, outdoor help.</p>
+</div>
+<button class="btn" onclick="book('Yard Work')">Book</button>
+</div>
+
+<!-- CAR -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70">
+<div class="card-content">
+<h3>Car Cleaning</h3>
+<p>Interior + exterior wash & detail.</p>
+</div>
+<button class="btn" onclick="book('Car Cleaning')">Book</button>
+</div>
+
+</div>
+</section>
+
+<section class="contact">
+<h2>Contact</h2>
+
+<p>Email me anytime:</p>
+<p class="email">evanthehandyteen@gmail.com</p>
+
+</section>
+
+<footer>
+© 2026 Evan Handy Services
+</footer>
+
+<script>
+
+function book(service){
+
+const msg =
+`Hi Evan, I would like to book: ${service}`;
+
+window.location.href =
+`mailto:evanthehandyteen@gmail.com?subject=Service Booking&body=` + encodeURIComponent(msg);
+
+}
+
+</script>
+
+</body>
+</html>
